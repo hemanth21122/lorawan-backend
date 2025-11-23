@@ -1,0 +1,1433 @@
+[
+  {
+    "_id": "690e59224c845f23faef57ac",
+    "node_id": 1,
+    "temperature": 28.60322995604952,
+    "soilMoisture": 44.1832801398806,
+    "timestamp": "2025-11-07T20:40:02.429Z",
+    "received_at": "2025-11-07T20:40:02.434Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59244c845f23faef57ae",
+    "node_id": 1,
+    "temperature": 27.540057715871583,
+    "soilMoisture": 44.06734765441565,
+    "timestamp": "2025-11-07T20:40:04.438Z",
+    "received_at": "2025-11-07T20:40:04.439Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59264c845f23faef57b0",
+    "node_id": 1,
+    "temperature": 27.2046236958421,
+    "soilMoisture": 46.99170505551806,
+    "timestamp": "2025-11-07T20:40:06.449Z",
+    "received_at": "2025-11-07T20:40:06.451Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59284c845f23faef57b2",
+    "node_id": 1,
+    "temperature": 28.10769109407058,
+    "soilMoisture": 49.63245673558639,
+    "timestamp": "2025-11-07T20:40:08.463Z",
+    "received_at": "2025-11-07T20:40:08.464Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e592a4c845f23faef57b4",
+    "node_id": 1,
+    "temperature": 28.80357317946506,
+    "soilMoisture": 47.22168072059079,
+    "timestamp": "2025-11-07T20:40:10.475Z",
+    "received_at": "2025-11-07T20:40:10.475Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e592c4c845f23faef57b6",
+    "node_id": 1,
+    "temperature": 29.387730081842392,
+    "soilMoisture": 45.10484675542946,
+    "timestamp": "2025-11-07T20:40:12.485Z",
+    "received_at": "2025-11-07T20:40:12.485Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e592e4c845f23faef57b8",
+    "node_id": 1,
+    "temperature": 29.652798825123064,
+    "soilMoisture": 44.37178383219247,
+    "timestamp": "2025-11-07T20:40:14.495Z",
+    "received_at": "2025-11-07T20:40:14.496Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59304c845f23faef57ba",
+    "node_id": 1,
+    "temperature": 30.596322492878027,
+    "soilMoisture": 40.60474506734525,
+    "timestamp": "2025-11-07T20:40:16.511Z",
+    "received_at": "2025-11-07T20:40:16.511Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59324c845f23faef57bc",
+    "node_id": 1,
+    "temperature": 31.659489064679594,
+    "soilMoisture": 36.863125852682266,
+    "timestamp": "2025-11-07T20:40:18.518Z",
+    "received_at": "2025-11-07T20:40:18.518Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59344c845f23faef57be",
+    "node_id": 1,
+    "temperature": 31.577660403204145,
+    "soilMoisture": 37.136371632073896,
+    "timestamp": "2025-11-07T20:40:20.528Z",
+    "received_at": "2025-11-07T20:40:20.529Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59364c845f23faef57c0",
+    "node_id": 1,
+    "temperature": 32.64486221783002,
+    "soilMoisture": 38.07789802953514,
+    "timestamp": "2025-11-07T20:40:22.539Z",
+    "received_at": "2025-11-07T20:40:22.539Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59384c845f23faef57c2",
+    "node_id": 1,
+    "temperature": 31.86154702472309,
+    "soilMoisture": 38.733180188193366,
+    "timestamp": "2025-11-07T20:40:24.547Z",
+    "received_at": "2025-11-07T20:40:24.548Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e593a4c845f23faef57c4",
+    "node_id": 1,
+    "temperature": 31.657517885786987,
+    "soilMoisture": 40.00673817578037,
+    "timestamp": "2025-11-07T20:40:26.548Z",
+    "received_at": "2025-11-07T20:40:26.548Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e593c4c845f23faef57c6",
+    "node_id": 1,
+    "temperature": 31.57340580960787,
+    "soilMoisture": 43.48943298349938,
+    "timestamp": "2025-11-07T20:40:28.556Z",
+    "received_at": "2025-11-07T20:40:28.556Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e593e4c845f23faef57c8",
+    "node_id": 1,
+    "temperature": 31.11267525223457,
+    "soilMoisture": 46.347765993131794,
+    "timestamp": "2025-11-07T20:40:30.570Z",
+    "received_at": "2025-11-07T20:40:30.570Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59404c845f23faef57ca",
+    "node_id": 1,
+    "temperature": 30.14464384336299,
+    "soilMoisture": 49.29021470415794,
+    "timestamp": "2025-11-07T20:40:32.581Z",
+    "received_at": "2025-11-07T20:40:32.581Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59424c845f23faef57cc",
+    "node_id": 1,
+    "temperature": 30.697301828466053,
+    "soilMoisture": 50.70468327564991,
+    "timestamp": "2025-11-07T20:40:34.592Z",
+    "received_at": "2025-11-07T20:40:34.593Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59444c845f23faef57ce",
+    "node_id": 1,
+    "temperature": 31.935576676432696,
+    "soilMoisture": 51.021999188115714,
+    "timestamp": "2025-11-07T20:40:36.604Z",
+    "received_at": "2025-11-07T20:40:36.604Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59464c845f23faef57d0",
+    "node_id": 1,
+    "temperature": 31.097154309557578,
+    "soilMoisture": 54.192994205551784,
+    "timestamp": "2025-11-07T20:40:38.605Z",
+    "received_at": "2025-11-07T20:40:38.605Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59484c845f23faef57d2",
+    "node_id": 1,
+    "temperature": 30.312800063511805,
+    "soilMoisture": 55.45607993867612,
+    "timestamp": "2025-11-07T20:40:40.609Z",
+    "received_at": "2025-11-07T20:40:40.609Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e594a4c845f23faef57d4",
+    "node_id": 1,
+    "temperature": 29.10543065074519,
+    "soilMoisture": 53.700838469718185,
+    "timestamp": "2025-11-07T20:40:42.623Z",
+    "received_at": "2025-11-07T20:40:42.624Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e594c4c845f23faef57d6",
+    "node_id": 1,
+    "temperature": 28.990217619483982,
+    "soilMoisture": 52.40069751335845,
+    "timestamp": "2025-11-07T20:40:44.630Z",
+    "received_at": "2025-11-07T20:40:44.630Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e594e4c845f23faef57d8",
+    "node_id": 1,
+    "temperature": 29.415094291047893,
+    "soilMoisture": 50.576995387557034,
+    "timestamp": "2025-11-07T20:40:46.637Z",
+    "received_at": "2025-11-07T20:40:46.637Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59504c845f23faef57da",
+    "node_id": 1,
+    "temperature": 29.488485315128884,
+    "soilMoisture": 48.33220910288279,
+    "timestamp": "2025-11-07T20:40:48.651Z",
+    "received_at": "2025-11-07T20:40:48.651Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59524c845f23faef57dc",
+    "node_id": 1,
+    "temperature": 29.003480814163215,
+    "soilMoisture": 51.83620359150318,
+    "timestamp": "2025-11-07T20:40:50.663Z",
+    "received_at": "2025-11-07T20:40:50.664Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59544c845f23faef57de",
+    "node_id": 1,
+    "temperature": 28.91570784484522,
+    "soilMoisture": 49.759092089028805,
+    "timestamp": "2025-11-07T20:40:52.679Z",
+    "received_at": "2025-11-07T20:40:52.679Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59564c845f23faef57e0",
+    "node_id": 1,
+    "temperature": 29.94660761901875,
+    "soilMoisture": 49.78127296173578,
+    "timestamp": "2025-11-07T20:40:54.680Z",
+    "received_at": "2025-11-07T20:40:54.681Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59584c845f23faef57e2",
+    "node_id": 1,
+    "temperature": 28.934554857476567,
+    "soilMoisture": 49.33834933108697,
+    "timestamp": "2025-11-07T20:40:56.696Z",
+    "received_at": "2025-11-07T20:40:56.696Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e595a4c845f23faef57e4",
+    "node_id": 1,
+    "temperature": 29.768382632591496,
+    "soilMoisture": 45.67199389297487,
+    "timestamp": "2025-11-07T20:40:58.697Z",
+    "received_at": "2025-11-07T20:40:58.697Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e595c4c845f23faef57e6",
+    "node_id": 1,
+    "temperature": 30.609044169788316,
+    "soilMoisture": 46.976324201041336,
+    "timestamp": "2025-11-07T20:41:00.709Z",
+    "received_at": "2025-11-07T20:41:00.710Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e595e4c845f23faef57e8",
+    "node_id": 1,
+    "temperature": 29.6975375656235,
+    "soilMoisture": 49.13663617299283,
+    "timestamp": "2025-11-07T20:41:02.719Z",
+    "received_at": "2025-11-07T20:41:02.720Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59604c845f23faef57ea",
+    "node_id": 1,
+    "temperature": 29.400052634727093,
+    "soilMoisture": 51.92906465885432,
+    "timestamp": "2025-11-07T20:41:04.728Z",
+    "received_at": "2025-11-07T20:41:04.728Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59624c845f23faef57ec",
+    "node_id": 1,
+    "temperature": 29.440794864622724,
+    "soilMoisture": 53.55088504375686,
+    "timestamp": "2025-11-07T20:41:06.737Z",
+    "received_at": "2025-11-07T20:41:06.738Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59644c845f23faef57ee",
+    "node_id": 1,
+    "temperature": 28.46661064113435,
+    "soilMoisture": 56.63237489453001,
+    "timestamp": "2025-11-07T20:41:08.749Z",
+    "received_at": "2025-11-07T20:41:08.749Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59664c845f23faef57f0",
+    "node_id": 1,
+    "temperature": 28.838523462203078,
+    "soilMoisture": 58.48733628916964,
+    "timestamp": "2025-11-07T20:41:10.760Z",
+    "received_at": "2025-11-07T20:41:10.760Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59684c845f23faef57f2",
+    "node_id": 1,
+    "temperature": 28.201649066226103,
+    "soilMoisture": 58.09730729871082,
+    "timestamp": "2025-11-07T20:41:12.774Z",
+    "received_at": "2025-11-07T20:41:12.775Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e596a4c845f23faef57f4",
+    "node_id": 1,
+    "temperature": 28.02240393060882,
+    "soilMoisture": 56.316432424774476,
+    "timestamp": "2025-11-07T20:41:14.782Z",
+    "received_at": "2025-11-07T20:41:14.783Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e596c4c845f23faef57f6",
+    "node_id": 1,
+    "temperature": 27.578667755722602,
+    "soilMoisture": 55.4668158423173,
+    "timestamp": "2025-11-07T20:41:16.786Z",
+    "received_at": "2025-11-07T20:41:16.786Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e596e4c845f23faef57f8",
+    "node_id": 1,
+    "temperature": 27.088383039412165,
+    "soilMoisture": 55.68015344195502,
+    "timestamp": "2025-11-07T20:41:18.794Z",
+    "received_at": "2025-11-07T20:41:18.795Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59704c845f23faef57fa",
+    "node_id": 1,
+    "temperature": 28.234560761410137,
+    "soilMoisture": 52.528868660282946,
+    "timestamp": "2025-11-07T20:41:20.809Z",
+    "received_at": "2025-11-07T20:41:20.809Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59724c845f23faef57fc",
+    "node_id": 1,
+    "temperature": 29.11937925773678,
+    "soilMoisture": 50.06144707169052,
+    "timestamp": "2025-11-07T20:41:22.809Z",
+    "received_at": "2025-11-07T20:41:22.809Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59744c845f23faef57fe",
+    "node_id": 1,
+    "temperature": 28.962682973071047,
+    "soilMoisture": 50.60665772951906,
+    "timestamp": "2025-11-07T20:41:24.845Z",
+    "received_at": "2025-11-07T20:41:24.845Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59764c845f23faef5800",
+    "node_id": 1,
+    "temperature": 28.684215322985516,
+    "soilMoisture": 47.31747305747369,
+    "timestamp": "2025-11-07T20:41:26.849Z",
+    "received_at": "2025-11-07T20:41:26.849Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59784c845f23faef5802",
+    "node_id": 1,
+    "temperature": 27.666321884321633,
+    "soilMoisture": 48.91431934884949,
+    "timestamp": "2025-11-07T20:41:28.859Z",
+    "received_at": "2025-11-07T20:41:28.860Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e597a4c845f23faef5804",
+    "node_id": 1,
+    "temperature": 28.559945861476944,
+    "soilMoisture": 48.22178681434942,
+    "timestamp": "2025-11-07T20:41:30.869Z",
+    "received_at": "2025-11-07T20:41:30.870Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e597c4c845f23faef5806",
+    "node_id": 1,
+    "temperature": 29.70564437231543,
+    "soilMoisture": 45.7678060630098,
+    "timestamp": "2025-11-07T20:41:32.877Z",
+    "received_at": "2025-11-07T20:41:32.878Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e597e4c845f23faef5808",
+    "node_id": 1,
+    "temperature": 28.793169651022428,
+    "soilMoisture": 44.917924381006316,
+    "timestamp": "2025-11-07T20:41:34.885Z",
+    "received_at": "2025-11-07T20:41:34.885Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59804c845f23faef580a",
+    "node_id": 1,
+    "temperature": 28.47722632092703,
+    "soilMoisture": 43.75577245445653,
+    "timestamp": "2025-11-07T20:41:36.892Z",
+    "received_at": "2025-11-07T20:41:36.893Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59824c845f23faef580c",
+    "node_id": 1,
+    "temperature": 29.549753165990055,
+    "soilMoisture": 42.087710235109604,
+    "timestamp": "2025-11-07T20:41:38.904Z",
+    "received_at": "2025-11-07T20:41:38.904Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59844c845f23faef580e",
+    "node_id": 1,
+    "temperature": 29.376177820397352,
+    "soilMoisture": 42.30383060595608,
+    "timestamp": "2025-11-07T20:41:40.907Z",
+    "received_at": "2025-11-07T20:41:40.908Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59864c845f23faef5810",
+    "node_id": 1,
+    "temperature": 29.410058715950225,
+    "soilMoisture": 44.438101042460175,
+    "timestamp": "2025-11-07T20:41:42.919Z",
+    "received_at": "2025-11-07T20:41:42.919Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59884c845f23faef5812",
+    "node_id": 1,
+    "temperature": 30.583981357880326,
+    "soilMoisture": 46.26408268202158,
+    "timestamp": "2025-11-07T20:41:44.931Z",
+    "received_at": "2025-11-07T20:41:44.931Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e598a4c845f23faef5814",
+    "node_id": 1,
+    "temperature": 31.778841315209412,
+    "soilMoisture": 43.03417502244434,
+    "timestamp": "2025-11-07T20:41:46.932Z",
+    "received_at": "2025-11-07T20:41:46.932Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e598c4c845f23faef5816",
+    "node_id": 1,
+    "temperature": 31.22015644205139,
+    "soilMoisture": 45.88914645068898,
+    "timestamp": "2025-11-07T20:41:48.936Z",
+    "received_at": "2025-11-07T20:41:48.937Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e598e4c845f23faef5818",
+    "node_id": 1,
+    "temperature": 31.295978647243228,
+    "soilMoisture": 42.67803850246131,
+    "timestamp": "2025-11-07T20:41:50.937Z",
+    "received_at": "2025-11-07T20:41:50.937Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59904c845f23faef581a",
+    "node_id": 1,
+    "temperature": 31.58895782920746,
+    "soilMoisture": 40.62488520160053,
+    "timestamp": "2025-11-07T20:41:52.950Z",
+    "received_at": "2025-11-07T20:41:52.950Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59924c845f23faef581c",
+    "node_id": 1,
+    "temperature": 31.597769221872763,
+    "soilMoisture": 37.82734319886062,
+    "timestamp": "2025-11-07T20:41:54.965Z",
+    "received_at": "2025-11-07T20:41:54.966Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59944c845f23faef581e",
+    "node_id": 1,
+    "temperature": 32.76387369359761,
+    "soilMoisture": 40.27624258460147,
+    "timestamp": "2025-11-07T20:41:56.978Z",
+    "received_at": "2025-11-07T20:41:56.979Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59964c845f23faef5820",
+    "node_id": 1,
+    "temperature": 32.20495393592716,
+    "soilMoisture": 41.756247997041456,
+    "timestamp": "2025-11-07T20:41:58.991Z",
+    "received_at": "2025-11-07T20:41:58.991Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59994c845f23faef5822",
+    "node_id": 1,
+    "temperature": 32.17950113791287,
+    "soilMoisture": 44.00732288555699,
+    "timestamp": "2025-11-07T20:42:01.004Z",
+    "received_at": "2025-11-07T20:42:01.005Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e599b4c845f23faef5824",
+    "node_id": 1,
+    "temperature": 31.507217534878777,
+    "soilMoisture": 46.85535407863093,
+    "timestamp": "2025-11-07T20:42:03.013Z",
+    "received_at": "2025-11-07T20:42:03.013Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e599d4c845f23faef5826",
+    "node_id": 1,
+    "temperature": 31.99796263867464,
+    "soilMoisture": 47.42947076773447,
+    "timestamp": "2025-11-07T20:42:05.018Z",
+    "received_at": "2025-11-07T20:42:05.018Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e599f4c845f23faef5828",
+    "node_id": 1,
+    "temperature": 30.944296226800247,
+    "soilMoisture": 47.14771573895856,
+    "timestamp": "2025-11-07T20:42:07.028Z",
+    "received_at": "2025-11-07T20:42:07.028Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59a14c845f23faef582a",
+    "node_id": 1,
+    "temperature": 31.603347964974034,
+    "soilMoisture": 46.89133065955651,
+    "timestamp": "2025-11-07T20:42:09.038Z",
+    "received_at": "2025-11-07T20:42:09.038Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59a34c845f23faef582c",
+    "node_id": 1,
+    "temperature": 31.94114181778949,
+    "soilMoisture": 48.87160811593822,
+    "timestamp": "2025-11-07T20:42:11.042Z",
+    "received_at": "2025-11-07T20:42:11.042Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59a54c845f23faef582e",
+    "node_id": 1,
+    "temperature": 31.104017594382572,
+    "soilMoisture": 47.67194285458173,
+    "timestamp": "2025-11-07T20:42:13.058Z",
+    "received_at": "2025-11-07T20:42:13.058Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59a74c845f23faef5830",
+    "node_id": 1,
+    "temperature": 30.60449945207836,
+    "soilMoisture": 46.86703834703653,
+    "timestamp": "2025-11-07T20:42:15.071Z",
+    "received_at": "2025-11-07T20:42:15.071Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59a94c845f23faef5832",
+    "node_id": 1,
+    "temperature": 31.616489999818686,
+    "soilMoisture": 46.349157843762995,
+    "timestamp": "2025-11-07T20:42:17.080Z",
+    "received_at": "2025-11-07T20:42:17.080Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59ab4c845f23faef5834",
+    "node_id": 1,
+    "temperature": 31.83585300976053,
+    "soilMoisture": 49.82322942910486,
+    "timestamp": "2025-11-07T20:42:19.086Z",
+    "received_at": "2025-11-07T20:42:19.087Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59ad4c845f23faef5836",
+    "node_id": 1,
+    "temperature": 31.974806923931958,
+    "soilMoisture": 50.69778976634721,
+    "timestamp": "2025-11-07T20:42:21.087Z",
+    "received_at": "2025-11-07T20:42:21.087Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59af4c845f23faef5838",
+    "node_id": 1,
+    "temperature": 30.84652708904885,
+    "soilMoisture": 51.42286739813106,
+    "timestamp": "2025-11-07T20:42:23.093Z",
+    "received_at": "2025-11-07T20:42:23.093Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59b14c845f23faef583a",
+    "node_id": 1,
+    "temperature": 32.02346114940682,
+    "soilMoisture": 53.61721541138367,
+    "timestamp": "2025-11-07T20:42:25.102Z",
+    "received_at": "2025-11-07T20:42:25.102Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59b34c845f23faef583c",
+    "node_id": 1,
+    "temperature": 31.364503789820713,
+    "soilMoisture": 51.01496706320176,
+    "timestamp": "2025-11-07T20:42:27.110Z",
+    "received_at": "2025-11-07T20:42:27.110Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59b54c845f23faef583e",
+    "node_id": 1,
+    "temperature": 32.45633750042976,
+    "soilMoisture": 51.97445532754337,
+    "timestamp": "2025-11-07T20:42:29.120Z",
+    "received_at": "2025-11-07T20:42:29.121Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59b74c845f23faef5840",
+    "node_id": 1,
+    "temperature": 33.439011439108455,
+    "soilMoisture": 54.67230619659354,
+    "timestamp": "2025-11-07T20:42:31.123Z",
+    "received_at": "2025-11-07T20:42:31.123Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59b94c845f23faef5842",
+    "node_id": 1,
+    "temperature": 32.22855978095704,
+    "soilMoisture": 52.743255334228735,
+    "timestamp": "2025-11-07T20:42:33.128Z",
+    "received_at": "2025-11-07T20:42:33.129Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59bb4c845f23faef5844",
+    "node_id": 1,
+    "temperature": 31.113404946875256,
+    "soilMoisture": 52.8233113347899,
+    "timestamp": "2025-11-07T20:42:35.134Z",
+    "received_at": "2025-11-07T20:42:35.134Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59bd4c845f23faef5846",
+    "node_id": 1,
+    "temperature": 32.21790359955422,
+    "soilMoisture": 52.96471640709046,
+    "timestamp": "2025-11-07T20:42:37.143Z",
+    "received_at": "2025-11-07T20:42:37.143Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59bf4c845f23faef5848",
+    "node_id": 1,
+    "temperature": 32.819789151420856,
+    "soilMoisture": 54.2395725644577,
+    "timestamp": "2025-11-07T20:42:39.145Z",
+    "received_at": "2025-11-07T20:42:39.145Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59c14c845f23faef584a",
+    "node_id": 1,
+    "temperature": 33.103602786860804,
+    "soilMoisture": 50.36226010619977,
+    "timestamp": "2025-11-07T20:42:41.161Z",
+    "received_at": "2025-11-07T20:42:41.161Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59c34c845f23faef584c",
+    "node_id": 1,
+    "temperature": 34.25361701417375,
+    "soilMoisture": 53.558338467821045,
+    "timestamp": "2025-11-07T20:42:43.166Z",
+    "received_at": "2025-11-07T20:42:43.167Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59c54c845f23faef584e",
+    "node_id": 1,
+    "temperature": 35.27786709894233,
+    "soilMoisture": 54.88277908408463,
+    "timestamp": "2025-11-07T20:42:45.180Z",
+    "received_at": "2025-11-07T20:42:45.180Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59fc2246dd799c385814",
+    "node_id": 1,
+    "temperature": 20.973886025800823,
+    "soilMoisture": 59.725781927316525,
+    "timestamp": "2025-11-07T20:43:40.255Z",
+    "received_at": "2025-11-07T20:43:40.259Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e59fe2246dd799c385816",
+    "node_id": 1,
+    "temperature": 20.501262878647495,
+    "soilMoisture": 63.4702806963946,
+    "timestamp": "2025-11-07T20:43:42.265Z",
+    "received_at": "2025-11-07T20:43:42.266Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5a002246dd799c385818",
+    "node_id": 1,
+    "temperature": 20.832734172957615,
+    "soilMoisture": 66.68155836338194,
+    "timestamp": "2025-11-07T20:43:44.264Z",
+    "received_at": "2025-11-07T20:43:44.265Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5a022246dd799c38581a",
+    "node_id": 1,
+    "temperature": 19.709318433417998,
+    "soilMoisture": 68.47515780249392,
+    "timestamp": "2025-11-07T20:43:46.279Z",
+    "received_at": "2025-11-07T20:43:46.280Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5a042246dd799c38581c",
+    "node_id": 1,
+    "temperature": 20.320808755530308,
+    "soilMoisture": 66.4615376360457,
+    "timestamp": "2025-11-07T20:43:48.281Z",
+    "received_at": "2025-11-07T20:43:48.282Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5a062246dd799c38581e",
+    "node_id": 1,
+    "temperature": 19.405105172037004,
+    "soilMoisture": 69.19449241707335,
+    "timestamp": "2025-11-07T20:43:50.291Z",
+    "received_at": "2025-11-07T20:43:50.291Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5a082246dd799c385820",
+    "node_id": 1,
+    "temperature": 20.21257470564818,
+    "soilMoisture": 69.7773691868686,
+    "timestamp": "2025-11-07T20:43:52.291Z",
+    "received_at": "2025-11-07T20:43:52.291Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5a0a2246dd799c385822",
+    "node_id": 1,
+    "temperature": 19.045139143982954,
+    "soilMoisture": 71.05244242504634,
+    "timestamp": "2025-11-07T20:43:54.300Z",
+    "received_at": "2025-11-07T20:43:54.301Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5a0c2246dd799c385824",
+    "node_id": 1,
+    "temperature": 19.00804206586621,
+    "soilMoisture": 68.81826762399749,
+    "timestamp": "2025-11-07T20:43:56.315Z",
+    "received_at": "2025-11-07T20:43:56.316Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5a0e2246dd799c385826",
+    "node_id": 1,
+    "temperature": 17.9534983070007,
+    "soilMoisture": 66.50316418777192,
+    "timestamp": "2025-11-07T20:43:58.335Z",
+    "received_at": "2025-11-07T20:43:58.336Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5a102246dd799c385828",
+    "node_id": 1,
+    "temperature": 17.533792634956725,
+    "soilMoisture": 65.96240896936885,
+    "timestamp": "2025-11-07T20:44:00.338Z",
+    "received_at": "2025-11-07T20:44:00.338Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5a122246dd799c38582a",
+    "node_id": 1,
+    "temperature": 16.78365537546452,
+    "soilMoisture": 67.29685775090789,
+    "timestamp": "2025-11-07T20:44:02.353Z",
+    "received_at": "2025-11-07T20:44:02.354Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5a142246dd799c38582c",
+    "node_id": 1,
+    "temperature": 17.27026535811933,
+    "soilMoisture": 63.91261763333982,
+    "timestamp": "2025-11-07T20:44:04.363Z",
+    "received_at": "2025-11-07T20:44:04.363Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5a162246dd799c38582e",
+    "node_id": 1,
+    "temperature": 18.50017840606191,
+    "soilMoisture": 62.2667632983016,
+    "timestamp": "2025-11-07T20:44:06.378Z",
+    "received_at": "2025-11-07T20:44:06.378Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b3dae3d341d65bab4d4",
+    "node_id": 1,
+    "temperature": 28.01431533010523,
+    "soilMoisture": 65.22692548397994,
+    "timestamp": "2025-11-07T20:49:01.979Z",
+    "received_at": "2025-11-07T20:49:01.984Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b3fae3d341d65bab4d6",
+    "node_id": 1,
+    "temperature": 28.570973220638574,
+    "soilMoisture": 61.456383994684074,
+    "timestamp": "2025-11-07T20:49:03.981Z",
+    "received_at": "2025-11-07T20:49:03.982Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b41ae3d341d65bab4d8",
+    "node_id": 1,
+    "temperature": 29.077148098750943,
+    "soilMoisture": 58.755659978061544,
+    "timestamp": "2025-11-07T20:49:05.990Z",
+    "received_at": "2025-11-07T20:49:05.990Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b43ae3d341d65bab4da",
+    "node_id": 1,
+    "temperature": 30.27771420512732,
+    "soilMoisture": 62.12619794723878,
+    "timestamp": "2025-11-07T20:49:07.991Z",
+    "received_at": "2025-11-07T20:49:07.991Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b45ae3d341d65bab4dc",
+    "node_id": 1,
+    "temperature": 30.790687468140227,
+    "soilMoisture": 59.112503425555374,
+    "timestamp": "2025-11-07T20:49:09.998Z",
+    "received_at": "2025-11-07T20:49:09.999Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b48ae3d341d65bab4de",
+    "node_id": 1,
+    "temperature": 29.840877532391886,
+    "soilMoisture": 58.28107336416167,
+    "timestamp": "2025-11-07T20:49:12.009Z",
+    "received_at": "2025-11-07T20:49:12.009Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b4aae3d341d65bab4e0",
+    "node_id": 1,
+    "temperature": 28.836749787523626,
+    "soilMoisture": 56.61827373204211,
+    "timestamp": "2025-11-07T20:49:14.023Z",
+    "received_at": "2025-11-07T20:49:14.023Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b4cae3d341d65bab4e2",
+    "node_id": 1,
+    "temperature": 27.935045189656993,
+    "soilMoisture": 56.79125587681052,
+    "timestamp": "2025-11-07T20:49:16.035Z",
+    "received_at": "2025-11-07T20:49:16.035Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b4eae3d341d65bab4e4",
+    "node_id": 1,
+    "temperature": 28.338118041594758,
+    "soilMoisture": 55.10107833612684,
+    "timestamp": "2025-11-07T20:49:18.040Z",
+    "received_at": "2025-11-07T20:49:18.041Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b50ae3d341d65bab4e6",
+    "node_id": 1,
+    "temperature": 27.281050215470344,
+    "soilMoisture": 54.8398127510453,
+    "timestamp": "2025-11-07T20:49:20.052Z",
+    "received_at": "2025-11-07T20:49:20.053Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b52ae3d341d65bab4e8",
+    "node_id": 1,
+    "temperature": 27.013828884751234,
+    "soilMoisture": 52.15302917286519,
+    "timestamp": "2025-11-07T20:49:22.057Z",
+    "received_at": "2025-11-07T20:49:22.057Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b54ae3d341d65bab4ea",
+    "node_id": 1,
+    "temperature": 26.994288157783707,
+    "soilMoisture": 48.64877611380875,
+    "timestamp": "2025-11-07T20:49:24.065Z",
+    "received_at": "2025-11-07T20:49:24.066Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b56ae3d341d65bab4ec",
+    "node_id": 1,
+    "temperature": 27.17257127594666,
+    "soilMoisture": 51.69882445026895,
+    "timestamp": "2025-11-07T20:49:26.075Z",
+    "received_at": "2025-11-07T20:49:26.075Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b58ae3d341d65bab4ee",
+    "node_id": 1,
+    "temperature": 27.885943425953435,
+    "soilMoisture": 55.30940284983787,
+    "timestamp": "2025-11-07T20:49:28.086Z",
+    "received_at": "2025-11-07T20:49:28.086Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b5aae3d341d65bab4f0",
+    "node_id": 1,
+    "temperature": 26.732404960684423,
+    "soilMoisture": 54.39985561236166,
+    "timestamp": "2025-11-07T20:49:30.088Z",
+    "received_at": "2025-11-07T20:49:30.088Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b5cae3d341d65bab4f2",
+    "node_id": 1,
+    "temperature": 26.614722771197663,
+    "soilMoisture": 51.9864808449903,
+    "timestamp": "2025-11-07T20:49:32.099Z",
+    "received_at": "2025-11-07T20:49:32.099Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e5b5eae3d341d65bab4f4",
+    "node_id": 1,
+    "temperature": 27.124336510874134,
+    "soilMoisture": 50.53963468525827,
+    "timestamp": "2025-11-07T20:49:34.109Z",
+    "received_at": "2025-11-07T20:49:34.109Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e718bcf767aa099207668",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 53.1,
+    "timestamp": "2025-11-07T22:24:11.996Z",
+    "received_at": "2025-11-07T22:24:11.998Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e718ccf767aa09920766d",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:24:12.067Z",
+    "received_at": "2025-11-07T22:24:12.067Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7196cf767aa099207670",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 68.5,
+    "timestamp": "2025-11-07T22:24:22.149Z",
+    "received_at": "2025-11-07T22:24:22.150Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7196cf767aa099207673",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:24:22.184Z",
+    "received_at": "2025-11-07T22:24:22.185Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71a0cf767aa099207676",
+    "node_id": 1,
+    "temperature": 34.5,
+    "soilMoisture": 60.6,
+    "timestamp": "2025-11-07T22:24:32.282Z",
+    "received_at": "2025-11-07T22:24:32.282Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71a0cf767aa099207679",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:24:32.323Z",
+    "received_at": "2025-11-07T22:24:32.324Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71aacf767aa09920767c",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 57.4,
+    "timestamp": "2025-11-07T22:24:42.353Z",
+    "received_at": "2025-11-07T22:24:42.353Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71aacf767aa09920767f",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:24:42.384Z",
+    "received_at": "2025-11-07T22:24:42.385Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71b4cf767aa099207682",
+    "node_id": 1,
+    "temperature": 34.4,
+    "soilMoisture": 50.9,
+    "timestamp": "2025-11-07T22:24:52.419Z",
+    "received_at": "2025-11-07T22:24:52.420Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71b4cf767aa099207685",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:24:52.461Z",
+    "received_at": "2025-11-07T22:24:52.461Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71becf767aa099207688",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 55.8,
+    "timestamp": "2025-11-07T22:25:02.492Z",
+    "received_at": "2025-11-07T22:25:02.492Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71becf767aa09920768b",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:25:02.522Z",
+    "received_at": "2025-11-07T22:25:02.523Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71c8cf767aa09920768e",
+    "node_id": 1,
+    "temperature": 34.1,
+    "soilMoisture": 64.3,
+    "timestamp": "2025-11-07T22:25:12.567Z",
+    "received_at": "2025-11-07T22:25:12.568Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71c8cf767aa099207691",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:25:12.597Z",
+    "received_at": "2025-11-07T22:25:12.598Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71d2cf767aa099207694",
+    "node_id": 1,
+    "temperature": 33.4,
+    "soilMoisture": 50.8,
+    "timestamp": "2025-11-07T22:25:22.631Z",
+    "received_at": "2025-11-07T22:25:22.631Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71d2cf767aa099207697",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:25:22.664Z",
+    "received_at": "2025-11-07T22:25:22.665Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71dccf767aa09920769a",
+    "node_id": 1,
+    "temperature": 34,
+    "soilMoisture": 56,
+    "timestamp": "2025-11-07T22:25:32.697Z",
+    "received_at": "2025-11-07T22:25:32.697Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71dccf767aa09920769d",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:25:32.747Z",
+    "received_at": "2025-11-07T22:25:32.747Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71e6cf767aa0992076a0",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 57.3,
+    "timestamp": "2025-11-07T22:25:42.786Z",
+    "received_at": "2025-11-07T22:25:42.786Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71e6cf767aa0992076a3",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:25:42.935Z",
+    "received_at": "2025-11-07T22:25:42.935Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71f0cf767aa0992076a6",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 55.8,
+    "timestamp": "2025-11-07T22:25:52.969Z",
+    "received_at": "2025-11-07T22:25:52.969Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71f1cf767aa0992076a9",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:25:53.011Z",
+    "received_at": "2025-11-07T22:25:53.011Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71fbcf767aa0992076ac",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 68.3,
+    "timestamp": "2025-11-07T22:26:03.044Z",
+    "received_at": "2025-11-07T22:26:03.044Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e71fbcf767aa0992076af",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:26:03.072Z",
+    "received_at": "2025-11-07T22:26:03.072Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7205cf767aa0992076b2",
+    "node_id": 1,
+    "temperature": 34.6,
+    "soilMoisture": 64,
+    "timestamp": "2025-11-07T22:26:13.104Z",
+    "received_at": "2025-11-07T22:26:13.104Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7205cf767aa0992076b5",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:26:13.134Z",
+    "received_at": "2025-11-07T22:26:13.134Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e720fcf767aa0992076b8",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 54.5,
+    "timestamp": "2025-11-07T22:26:23.177Z",
+    "received_at": "2025-11-07T22:26:23.177Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e720fcf767aa0992076bb",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:26:23.209Z",
+    "received_at": "2025-11-07T22:26:23.209Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7219cf767aa0992076be",
+    "node_id": 1,
+    "temperature": 34.9,
+    "soilMoisture": 52.6,
+    "timestamp": "2025-11-07T22:26:33.238Z",
+    "received_at": "2025-11-07T22:26:33.238Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7219cf767aa0992076c1",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:26:33.270Z",
+    "received_at": "2025-11-07T22:26:33.270Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7223cf767aa0992076c4",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 53.5,
+    "timestamp": "2025-11-07T22:26:43.330Z",
+    "received_at": "2025-11-07T22:26:43.330Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7223cf767aa0992076c7",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:26:43.362Z",
+    "received_at": "2025-11-07T22:26:43.362Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e722dcf767aa0992076ca",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 61.3,
+    "timestamp": "2025-11-07T22:26:53.400Z",
+    "received_at": "2025-11-07T22:26:53.400Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e722dcf767aa0992076cd",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:26:53.433Z",
+    "received_at": "2025-11-07T22:26:53.434Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7237cf767aa0992076d0",
+    "node_id": 1,
+    "temperature": 34.1,
+    "soilMoisture": 53.6,
+    "timestamp": "2025-11-07T22:27:03.464Z",
+    "received_at": "2025-11-07T22:27:03.464Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7237cf767aa0992076d3",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:27:03.504Z",
+    "received_at": "2025-11-07T22:27:03.504Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7241cf767aa0992076d6",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 56.5,
+    "timestamp": "2025-11-07T22:27:13.539Z",
+    "received_at": "2025-11-07T22:27:13.539Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7241cf767aa0992076d9",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:27:13.579Z",
+    "received_at": "2025-11-07T22:27:13.579Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e724bcf767aa0992076dc",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 54.8,
+    "timestamp": "2025-11-07T22:27:23.621Z",
+    "received_at": "2025-11-07T22:27:23.621Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e724bcf767aa0992076df",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:27:23.649Z",
+    "received_at": "2025-11-07T22:27:23.650Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7255cf767aa0992076e2",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 50.8,
+    "timestamp": "2025-11-07T22:27:33.683Z",
+    "received_at": "2025-11-07T22:27:33.683Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7255cf767aa0992076e5",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:27:33.718Z",
+    "received_at": "2025-11-07T22:27:33.718Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e725fcf767aa0992076e8",
+    "node_id": 1,
+    "temperature": 35,
+    "soilMoisture": 58.1,
+    "timestamp": "2025-11-07T22:27:43.747Z",
+    "received_at": "2025-11-07T22:27:43.748Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e725fcf767aa0992076eb",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:27:43.778Z",
+    "received_at": "2025-11-07T22:27:43.778Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7269cf767aa0992076ee",
+    "node_id": 1,
+    "temperature": 34.1,
+    "soilMoisture": 55.7,
+    "timestamp": "2025-11-07T22:27:53.808Z",
+    "received_at": "2025-11-07T22:27:53.808Z",
+    "__v": 0
+  },
+  {
+    "_id": "690e7269cf767aa0992076f1",
+    "node_id": 2,
+    "temperature": 31.6,
+    "soilMoisture": 67.5,
+    "timestamp": "2025-11-07T22:27:53.841Z",
+    "received_at": "2025-11-07T22:27:53.841Z",
+    "__v": 0
+  }
+]
